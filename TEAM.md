@@ -13,11 +13,11 @@ Web Application
 
 | Roll No | Name | Role |
 |---|---|---|
-| 01 | Student 1 | Team Leader |
-| 02 | Student 2 | Frontend Developer |
-| 03 | Student 3 | Backend Developer |
-| 04 | Student 4 | Tester |
-| 05 | Student 5 | Documentation |
+| 01 | Shrutika kakade| Team Leader |
+| 02 | Sanskruti mohite | Frontend Developer |
+| 03 | Vaishnavi kemkar| Backend Developer |
+| 04 | Pragati pawar | Tester |
+| 05 | shila mohite | Documentation |
 
 ## Team Objective
 To work together and develop a Student Management System using Agile methodology.
