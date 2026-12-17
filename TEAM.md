@@ -24,5 +24,11 @@ Web Application
 | 04 | Pragati pawar | Tester |
 | 05 | shila mohite | Documentation |
 
+## technologies used
+html
+css
+javascript
+mysql
+
 ## Team Objective
 To work together and develop a Student Management System using Agile methodology.
