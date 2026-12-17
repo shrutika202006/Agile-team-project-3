@@ -1,4 +1,4 @@
-# Team Formation
+# Team Information
 
 ## Team Name
 Team Alpha
@@ -6,8 +6,13 @@ Team Alpha
 ## Project Name
 Student Management System
 
+## Prroject Discription
+the student management  system is the web based application. design to manage student information 
+
 ## Selected Domain
 Web Application
+
+
 
 ## Team Members
 
